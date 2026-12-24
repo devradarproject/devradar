@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>DevRadar · One new dev tool, every day.</title>
   <meta name="description" content="One new dev tool, every day. 60-second shorts on the AI and developer tools worth your time. Real numbers, real repos, no hype." />
-  <meta name="theme-color" content="#07130e" />
+  <meta name="theme-color" content="#ffffff" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="canonical" href="https://devradarproject.github.io/devradar/" />
   <meta property="og:type" content="website" />
@@ -17,336 +17,83 @@
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&family=JetBrains+Mono:wght@500;800&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400;500;600;700&family=Red+Hat+Mono:wght@500&display=swap" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header class="top">
-    <div class="wrap">
-      <a class="lockup" href="./" aria-label="DevRadar home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56" width="56" height="56"><defs><radialGradient id="halo"><stop offset="0.4" stop-color="#7dffb2" stop-opacity="0.55"/><stop offset="1" stop-color="#7dffb2" stop-opacity="0"/></radialGradient></defs><circle cx="28" cy="28" r="23.66" fill="none" stroke="#7dffb2" stroke-opacity="0.45" stroke-width="1.96"/><circle cx="28" cy="28" r="15.82" fill="none" stroke="#7dffb2" stroke-opacity="0.75" stroke-width="1.96"/><circle cx="28" cy="28" r="7.98" fill="none" stroke="#7dffb2" stroke-opacity="0.75" stroke-width="1.96"/><circle cx="28" cy="28" r="10.47" fill="url(#halo)"/><circle cx="28" cy="28" r="4.76" fill="#7dffb2"/></svg><div class="word">Dev<span>Radar</span></div></a>
-      <h1 class="tagline">One new dev tool, every day.</h1>
-      <p class="blurb">DevRadar watches GitHub, Hacker News and package registries for tools developers are starting to use, then explains one of them in under a minute.</p>
-      <div class="cta">
-        <a class="btn primary" href="https://www.youtube.com/@dailydevradar?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a>
-        <span class="handle">@dailydevradar</span>
-      </div>
-    </div>
+  <header class="wrap bar">
+    <a class="lockup" href="./"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="30" height="30" fill="#17191c"><path fill-rule="evenodd" d="M20 12H48a38 38 0 0 1 0 76H20ZM35 27H48a23 23 0 0 1 0 46H35Z"/><circle cx="50" cy="50" r="9.5"/></svg>DevRadar</a>
+    <a class="btn dark small" href="https://www.youtube.com/@dailydevradar?sub_confirmation=1">Subscribe</a>
   </header>
   <main>
-    <div class="wrap">
-      <section>
-        <p class="section-label">On the radar · 18 shorts</p>
-        <div class="grid">
-    <article class="card">
-      <a class="thumb" href="https://www.youtube.com/shorts/B8LyKCUzqZg" target="_blank" rel="noopener" aria-label="Watch: Transformers defines deep learning models once in PyTorch">
-        <img src="https://i.ytimg.com/vi/B8LyKCUzqZg/hqdefault.jpg" alt="" loading="lazy" width="480" height="360" />
-        <span class="play" aria-hidden="true"></span>
-      </a>
-      <div class="body">
-        <div class="meta"><time datetime="2026-12-24">Dec 24, 2026</time><span class="tag">Tool</span></div>
-        <h2>Transformers defines deep learning models once in PyTorch</h2>
+    <section class="wrap hero">
+      <div>
+        <h1>One new dev tool, every day.</h1>
+        <p>Each one explained in 60 seconds, with real numbers and a link to the source.</p>
+        <a class="btn" href="https://www.youtube.com/@dailydevradar?sub_confirmation=1">Subscribe on YouTube</a>
+      </div>
+      <article class="card">
+        <div class="card-top"><span class="icon" aria-hidden="true"><img src="icons/2026-12-24-2.png" alt="" width="56" height="56" loading="lazy" /></span><div><h2>Transformers</h2><a href="https://github.com/huggingface/transformers">huggingface/transformers</a></div></div>
         <p>Unsloth, vLLM, and llama.cpp all build on the same PyTorch model definition instead of writing their own.</p>
-        <div class="links">
-          <a class="watch" href="https://www.youtube.com/shorts/B8LyKCUzqZg" target="_blank" rel="noopener">Watch the short</a>
-          <a class="src" href="https://github.com/Bndrwe/bob" target="_blank" rel="noopener">Bndrwe/bob ↗</a>
-        </div>
+        <dl><div><dt>Stars</dt><dd>170,184</dd></div><div><dt>Language</dt><dd>Python</dd></div><div><dt>License</dt><dd>Apache-2.0</dd></div></dl>
+        <div class="cmd"><code>pip install &quot;transformers[torch]&quot;</code><button type="button" data-copy>Copy</button></div>
+        <a class="btn dark" href="https://www.youtube.com/shorts/B8LyKCUzqZg">Watch the short</a>
+      </article>
+    </section>
+    <section class="list">
+      <div class="wrap">
+        <div class="list-head"><h2>Every tool so far</h2><input type="search" aria-label="Find a tool" placeholder="Find a tool" /></div>
+        <ul class="tools">
+          <li><span class="icon" aria-hidden="true"><img src="icons/2026-12-24-2.png" alt="" width="56" height="56" loading="lazy" /></span><h3><a href="https://www.youtube.com/shorts/B8LyKCUzqZg">Transformers defines deep learning models once in PyTorch</a></h3><a class="src" href="https://github.com/huggingface/transformers">huggingface/transformers</a><time datetime="2026-12-24">Dec 24, 2026</time></li>
+          <li><span class="icon" aria-hidden="true"><img src="icons/2026-12-24.jpg" alt="" width="56" height="56" loading="lazy" /></span><h3><a href="https://www.youtube.com/shorts/trcPBWm8lYI">Bob renders 3D for AI agents from one 1.16 MB file</a></h3><a class="src" href="https://github.com/Bndrwe/bob">Bndrwe/bob</a><time datetime="2026-12-24">Dec 24, 2026</time></li>
+          <li><span class="icon" aria-hidden="true"><img src="icons/2026-12-23.png" alt="" width="56" height="56" loading="lazy" /></span><h3><a href="https://www.youtube.com/shorts/mNAvrufaAm8">LangChain core 1.9.6 stops re-sending traced run inputs</a></h3><a class="src" href="https://github.com/langchain-ai/langchain">langchain-ai/langchain</a><time datetime="2026-12-23">Dec 23, 2026</time></li>
+          <li><span class="icon" aria-hidden="true">T</span><h3><a href="https://www.youtube.com/shorts/ZJXB8nRB3co">Trollworks skips protobuf with tagged C structs</a></h3><a class="src" href="https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/">linkdd.github.io</a><time datetime="2026-12-22">Dec 22, 2026</time></li>
+          <li><span class="icon" aria-hidden="true"><img src="icons/2026-12-21.png" alt="" width="56" height="56" loading="lazy" /></span><h3><a href="https://www.youtube.com/shorts/3s6mbR4BtBE">NoModem turns a $5 ESP32-S3 into a real LTE phone</a></h3><a class="src" href="https://github.com/jonathanmuller/NoModem">jonathanmuller/NoModem</a><time datetime="2026-12-21">Dec 21, 2026</time></li>
+          <li><span class="icon" aria-hidden="true"><img src="icons/2026-12-20.png" alt="" width="56" height="56" loading="lazy" /></span><h3><a href="https://www.youtube.com/shorts/ANMDqsqz_n8">Immich 4.0 adds passkeys to self hosted photos</a></h3><a class="src" href="https://github.com/immich-app/immich">immich-app/immich</a><time datetime="2026-12-20">Dec 20, 2026</time></li>
+          <li><span class="icon" aria-hidden="true"><img src="icons/2026-12-18.jpg" alt="" width="56" height="56" loading="lazy" /></span><h3><a href="https://www.youtube.com/shorts/i4RHRRNGyqg">Freefall turns your voice into clicks on macOS</a></h3><a class="src" href="https://github.com/walidboulanouar/freefall">walidboulanouar/freefall</a><time datetime="2026-12-19">Dec 19, 2026</time></li>
+          <li><span class="icon" aria-hidden="true"><img src="icons/2026-12-19.png" alt="" width="56" height="56" loading="lazy" /></span><h3><a href="https://www.youtube.com/shorts/ogF6P0jmlIw">Rattle adds proof checked contracts to Rust like code</a></h3><a class="src" href="https://github.com/anthropics/rattle">anthropics/rattle</a><time datetime="2026-12-19">Dec 19, 2026</time></li>
+          <li><span class="icon" aria-hidden="true"><img src="icons/2026-12-17-3.png" alt="" width="56" height="56" loading="lazy" /></span><h3><a href="https://www.youtube.com/shorts/cQmSWHiezO8">Trivy scans containers and code for vulnerabilities</a></h3><a class="src" href="https://github.com/aquasecurity/trivy">aquasecurity/trivy</a><time datetime="2026-12-18">Dec 18, 2026</time></li>
+          <li><span class="icon" aria-hidden="true"><img src="icons/2026-12-17.png" alt="" width="56" height="56" loading="lazy" /></span><h3><a href="https://www.youtube.com/shorts/CnevgUvA7sM">Opensky 0.9.0 runs your desktop by voice or text</a></h3><a class="src" href="https://github.com/saadkamal/opensky">saadkamal/opensky</a><time datetime="2026-12-17">Dec 17, 2026</time></li>
+          <li><span class="icon" aria-hidden="true"><img src="icons/2026-12-16.jpg" alt="" width="56" height="56" loading="lazy" /></span><h3><a href="https://www.youtube.com/shorts/LyIjZwV3oFE">simbox runs Apple simulators and macOS VMs on Linux</a></h3><a class="src" href="https://github.com/anshpay/simbox">anshpay/simbox</a><time datetime="2026-12-16">Dec 16, 2026</time></li>
+          <li><span class="icon" aria-hidden="true"><img src="icons/2026-12-15.jpg" alt="" width="56" height="56" loading="lazy" /></span><h3><a href="https://www.youtube.com/shorts/wsFzOhyezx8">VODKA v0.7.5 skips the full shader rebuild on update</a></h3><a class="src" href="https://github.com/skuza-oss/vodka">skuza-oss/vodka</a><time datetime="2026-12-15">Dec 15, 2026</time></li>
+          <li><span class="icon" aria-hidden="true">T</span><h3><a href="https://www.youtube.com/shorts/QCPc4_nrWjI">The first steps on a fresh server, and why devs disagree</a></h3><a class="src" href="https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/">david.alvarezrosa.com</a><time datetime="2026-12-14">Dec 14, 2026</time></li>
+          <li><span class="icon" aria-hidden="true"><img src="icons/2026-12-13.png" alt="" width="56" height="56" loading="lazy" /></span><h3><a href="https://www.youtube.com/shorts/-CBF-_wkb34">Covex Neuron lifts per-user LLM speed 42% on Trainium</a></h3><a class="src" href="https://github.com/Covex-Code/covex-neuron">Covex-Code/covex-neuron</a><time datetime="2026-12-14">Dec 14, 2026</time></li>
+          <li><span class="icon" aria-hidden="true"><img src="icons/2026-12-12-2.png" alt="" width="56" height="56" loading="lazy" /></span><h3><a href="https://www.youtube.com/shorts/-mSJMm0a4cA">LarpCity runs an Xbox Series game natively on Windows</a></h3><a class="src" href="https://github.com/larpcity/larp">larpcity/larp</a><time datetime="2026-12-13">Dec 13, 2026</time></li>
+          <li><span class="icon" aria-hidden="true"><img src="icons/2026-12-12.jpg" alt="" width="56" height="56" loading="lazy" /></span><h3><a href="https://www.youtube.com/shorts/FnNflyYJ130">iDroid 0.6 boots macOS and iPadOS on an Android phone</a></h3><a class="src" href="https://github.com/tiann/iDroid">tiann/iDroid</a><time datetime="2026-12-12">Dec 12, 2026</time></li>
+          <li><span class="icon" aria-hidden="true">N</span><h3><a href="https://www.youtube.com/shorts/UayblTQLs34">Neovim 0.13 finally gets multicursor editing</a></h3><a class="src" href="https://neovim.io/news/release-0.13/">neovim.io</a><time datetime="2026-12-11">Dec 11, 2026</time></li>
+          <li><span class="icon" aria-hidden="true">O</span><h3><a href="https://www.youtube.com/shorts/AmiNqxkdUa0">Olo gives every coding agent its own Linux desktop</a></h3><a class="src" href="https://olo-desktop.com/">olo-desktop.com</a><time datetime="2026-12-10">Dec 10, 2026</time></li>
+        </ul>
+        <p class="none" role="status" hidden>No tool matches that search.</p>
       </div>
-    </article>
-
-    <article class="card">
-      <a class="thumb" href="https://www.youtube.com/shorts/trcPBWm8lYI" target="_blank" rel="noopener" aria-label="Watch: Bob renders 3D for AI agents from one 1.16 MB file">
-        <img src="https://i.ytimg.com/vi/trcPBWm8lYI/hqdefault.jpg" alt="" loading="lazy" width="480" height="360" />
-        <span class="play" aria-hidden="true"></span>
-      </a>
-      <div class="body">
-        <div class="meta"><time datetime="2026-12-24">Dec 24, 2026</time><span class="tag">Tool</span></div>
-        <h2>Bob renders 3D for AI agents from one 1.16 MB file</h2>
-        <p>Its stars jumped 647 in one day as AI agents use its checks to model, fix and render 3D.</p>
-        <div class="links">
-          <a class="watch" href="https://www.youtube.com/shorts/trcPBWm8lYI" target="_blank" rel="noopener">Watch the short</a>
-          <a class="src" href="https://github.com/Bndrwe/bob" target="_blank" rel="noopener">Bndrwe/bob ↗</a>
-        </div>
+    </section>
+    <section class="wrap facts">
+      <div>
+        <h2>Numbers come from the source</h2>
+        <p>Stars, versions and benchmarks are read from the project's own page or API. Found a mistake? <a href="https://github.com/devradarproject/devradar/issues">Open an issue</a>.</p>
       </div>
-    </article>
-
-    <article class="card">
-      <a class="thumb" href="https://www.youtube.com/shorts/mNAvrufaAm8" target="_blank" rel="noopener" aria-label="Watch: LangChain core 1.9.6 stops re-sending traced run inputs">
-        <img src="https://i.ytimg.com/vi/mNAvrufaAm8/hqdefault.jpg" alt="" loading="lazy" width="480" height="360" />
-        <span class="play" aria-hidden="true"></span>
-      </a>
-      <div class="body">
-        <div class="meta"><time datetime="2026-12-23">Dec 23, 2026</time><span class="tag">Release</span></div>
-        <h2>LangChain core 1.9.6 stops re-sending traced run inputs</h2>
-        <p>Build Python agents with less tracing overhead and fresh Python 3.15 support.</p>
-        <div class="links">
-          <a class="watch" href="https://www.youtube.com/shorts/mNAvrufaAm8" target="_blank" rel="noopener">Watch the short</a>
-          <a class="src" href="https://github.com/langchain-ai/langchain" target="_blank" rel="noopener">langchain-ai/langchain ↗</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="card">
-      <a class="thumb" href="https://www.youtube.com/shorts/ZJXB8nRB3co" target="_blank" rel="noopener" aria-label="Watch: Trollworks skips protobuf with tagged C structs">
-        <img src="https://i.ytimg.com/vi/ZJXB8nRB3co/hqdefault.jpg" alt="" loading="lazy" width="480" height="360" />
-        <span class="play" aria-hidden="true"></span>
-      </a>
-      <div class="body">
-        <div class="meta"><time datetime="2026-12-22">Dec 22, 2026</time><span class="tag">News</span></div>
-        <h2>Trollworks skips protobuf with tagged C structs</h2>
-        <p>A C game engine sends network messages with no protobuf and no extra schema language.</p>
-        <div class="links">
-          <a class="watch" href="https://www.youtube.com/shorts/ZJXB8nRB3co" target="_blank" rel="noopener">Watch the short</a>
-          <a class="src" href="https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/" target="_blank" rel="noopener">alastair.is ↗</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="card">
-      <a class="thumb" href="https://www.youtube.com/shorts/3s6mbR4BtBE" target="_blank" rel="noopener" aria-label="Watch: NoModem turns a $5 ESP32-S3 into a real LTE phone">
-        <img src="https://i.ytimg.com/vi/3s6mbR4BtBE/hqdefault.jpg" alt="" loading="lazy" width="480" height="360" />
-        <span class="play" aria-hidden="true"></span>
-      </a>
-      <div class="body">
-        <div class="meta"><time datetime="2026-12-21">Dec 21, 2026</time><span class="tag">Tool</span></div>
-        <h2>NoModem turns a $5 ESP32-S3 into a real LTE phone</h2>
-        <p>An ESP32-S3 Wi-Fi radio can join a real mobile network with no modem chip and no SIM card.</p>
-        <div class="links">
-          <a class="watch" href="https://www.youtube.com/shorts/3s6mbR4BtBE" target="_blank" rel="noopener">Watch the short</a>
-          <a class="src" href="https://github.com/jonathanmuller/NoModem" target="_blank" rel="noopener">jonathanmuller/NoModem ↗</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="card">
-      <a class="thumb" href="https://www.youtube.com/shorts/ANMDqsqz_n8" target="_blank" rel="noopener" aria-label="Watch: Immich 4.0 adds passkeys to self hosted photos">
-        <img src="https://i.ytimg.com/vi/ANMDqsqz_n8/hqdefault.jpg" alt="" loading="lazy" width="480" height="360" />
-        <span class="play" aria-hidden="true"></span>
-      </a>
-      <div class="body">
-        <div class="meta"><time datetime="2026-12-20">Dec 20, 2026</time><span class="tag">Release</span></div>
-        <h2>Immich 4.0 adds passkeys to self hosted photos</h2>
-        <p>A Google Photos alternative you run yourself just got a major upgrade.</p>
-        <div class="links">
-          <a class="watch" href="https://www.youtube.com/shorts/ANMDqsqz_n8" target="_blank" rel="noopener">Watch the short</a>
-          <a class="src" href="https://github.com/immich-app/immich" target="_blank" rel="noopener">immich-app/immich ↗</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="card">
-      <a class="thumb" href="https://www.youtube.com/shorts/i4RHRRNGyqg" target="_blank" rel="noopener" aria-label="Watch: Freefall turns your voice into clicks on macOS">
-        <img src="https://i.ytimg.com/vi/i4RHRRNGyqg/hqdefault.jpg" alt="" loading="lazy" width="480" height="360" />
-        <span class="play" aria-hidden="true"></span>
-      </a>
-      <div class="body">
-        <div class="meta"><time datetime="2026-12-19">Dec 19, 2026</time><span class="tag">Tool</span></div>
-        <h2>Freefall turns your voice into clicks on macOS</h2>
-        <p>A voice agent that watches your screen and acts while you talk.</p>
-        <div class="links">
-          <a class="watch" href="https://www.youtube.com/shorts/i4RHRRNGyqg" target="_blank" rel="noopener">Watch the short</a>
-          <a class="src" href="https://github.com/anthropics/rattle" target="_blank" rel="noopener">anthropics/rattle ↗</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="card">
-      <a class="thumb" href="https://www.youtube.com/shorts/ogF6P0jmlIw" target="_blank" rel="noopener" aria-label="Watch: Rattle adds proof checked contracts to Rust like code">
-        <img src="https://i.ytimg.com/vi/ogF6P0jmlIw/hqdefault.jpg" alt="" loading="lazy" width="480" height="360" />
-        <span class="play" aria-hidden="true"></span>
-      </a>
-      <div class="body">
-        <div class="meta"><time datetime="2026-12-19">Dec 19, 2026</time><span class="tag">News</span></div>
-        <h2>Rattle adds proof checked contracts to Rust like code</h2>
-        <p>Anthropic's new language aims to make low level code provably correct without slowing builds.</p>
-        <div class="links">
-          <a class="watch" href="https://www.youtube.com/shorts/ogF6P0jmlIw" target="_blank" rel="noopener">Watch the short</a>
-          <a class="src" href="https://github.com/anthropics/rattle" target="_blank" rel="noopener">anthropics/rattle ↗</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="card">
-      <a class="thumb" href="https://www.youtube.com/shorts/cQmSWHiezO8" target="_blank" rel="noopener" aria-label="Watch: Trivy scans containers and code for vulnerabilities">
-        <img src="https://i.ytimg.com/vi/cQmSWHiezO8/hqdefault.jpg" alt="" loading="lazy" width="480" height="360" />
-        <span class="play" aria-hidden="true"></span>
-      </a>
-      <div class="body">
-        <div class="meta"><time datetime="2026-12-18">Dec 18, 2026</time><span class="tag">Release</span></div>
-        <h2>Trivy scans containers and code for vulnerabilities</h2>
-        <p>One open source scanner checks images, filesystems, and Kubernetes for security issues.</p>
-        <div class="links">
-          <a class="watch" href="https://www.youtube.com/shorts/cQmSWHiezO8" target="_blank" rel="noopener">Watch the short</a>
-          <a class="src" href="https://github.com/walidboulanouar/freefall" target="_blank" rel="noopener">walidboulanouar/freefall ↗</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="card">
-      <a class="thumb" href="https://www.youtube.com/shorts/CnevgUvA7sM" target="_blank" rel="noopener" aria-label="Watch: Opensky 0.9.0 runs your desktop by voice or text">
-        <img src="https://i.ytimg.com/vi/CnevgUvA7sM/hqdefault.jpg" alt="" loading="lazy" width="480" height="360" />
-        <span class="play" aria-hidden="true"></span>
-      </a>
-      <div class="body">
-        <div class="meta"><time datetime="2026-12-17">Dec 17, 2026</time><span class="tag">Release</span></div>
-        <h2>Opensky 0.9.0 runs your desktop by voice or text</h2>
-        <p>A free open source agent that clicks, types, and opens apps for you.</p>
-        <div class="links">
-          <a class="watch" href="https://www.youtube.com/shorts/CnevgUvA7sM" target="_blank" rel="noopener">Watch the short</a>
-          <a class="src" href="https://github.com/saadkamal/opensky" target="_blank" rel="noopener">saadkamal/opensky ↗</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="card">
-      <a class="thumb" href="https://www.youtube.com/shorts/LyIjZwV3oFE" target="_blank" rel="noopener" aria-label="Watch: simbox runs Apple simulators and macOS VMs on Linux">
-        <img src="https://i.ytimg.com/vi/LyIjZwV3oFE/hqdefault.jpg" alt="" loading="lazy" width="480" height="360" />
-        <span class="play" aria-hidden="true"></span>
-      </a>
-      <div class="body">
-        <div class="meta"><time datetime="2026-12-16">Dec 16, 2026</time><span class="tag">Tool</span></div>
-        <h2>simbox runs Apple simulators and macOS VMs on Linux</h2>
-        <p>A Python CLI puts zero-VM iPhone simulators, macOS VMs and team Macs behind a declarative spec.</p>
-        <div class="links">
-          <a class="watch" href="https://www.youtube.com/shorts/LyIjZwV3oFE" target="_blank" rel="noopener">Watch the short</a>
-          <a class="src" href="https://github.com/anshpay/simbox" target="_blank" rel="noopener">anshpay/simbox ↗</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="card">
-      <a class="thumb" href="https://www.youtube.com/shorts/wsFzOhyezx8" target="_blank" rel="noopener" aria-label="Watch: VODKA v0.7.5 skips the full shader rebuild on update">
-        <img src="https://i.ytimg.com/vi/wsFzOhyezx8/hqdefault.jpg" alt="" loading="lazy" width="480" height="360" />
-        <span class="play" aria-hidden="true"></span>
-      </a>
-      <div class="body">
-        <div class="meta"><time datetime="2026-12-15">Dec 15, 2026</time><span class="tag">Release</span></div>
-        <h2>VODKA v0.7.5 skips the full shader rebuild on update</h2>
-        <p>VODKA v0.7.5 keeps your shader cache so updates skip a full rebuild.</p>
-        <div class="links">
-          <a class="watch" href="https://www.youtube.com/shorts/wsFzOhyezx8" target="_blank" rel="noopener">Watch the short</a>
-          <a class="src" href="https://github.com/skuza-oss/vodka" target="_blank" rel="noopener">skuza-oss/vodka ↗</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="card">
-      <a class="thumb" href="https://www.youtube.com/shorts/QCPc4_nrWjI" target="_blank" rel="noopener" aria-label="Watch: The first steps on a fresh server, and why devs disagree">
-        <img src="https://i.ytimg.com/vi/QCPc4_nrWjI/hqdefault.jpg" alt="" loading="lazy" width="480" height="360" />
-        <span class="play" aria-hidden="true"></span>
-      </a>
-      <div class="body">
-        <div class="meta"><time datetime="2026-12-14">Dec 14, 2026</time><span class="tag">News</span></div>
-        <h2>The first steps on a fresh server, and why devs disagree</h2>
-        <p>Debian, SSH keys, a firewall, auto-updates. Then readers swapped every tool.</p>
-        <div class="links">
-          <a class="watch" href="https://www.youtube.com/shorts/QCPc4_nrWjI" target="_blank" rel="noopener">Watch the short</a>
-          <a class="src" href="https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/" target="_blank" rel="noopener">david.alvarezrosa.com ↗</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="card">
-      <a class="thumb" href="https://www.youtube.com/shorts/-CBF-_wkb34" target="_blank" rel="noopener" aria-label="Watch: Covex Neuron lifts per-user LLM speed 42% on Trainium">
-        <img src="https://i.ytimg.com/vi/-CBF-_wkb34/hqdefault.jpg" alt="" loading="lazy" width="480" height="360" />
-        <span class="play" aria-hidden="true"></span>
-      </a>
-      <div class="body">
-        <div class="meta"><time datetime="2026-12-14">Dec 14, 2026</time><span class="tag">Tool</span></div>
-        <h2>Covex Neuron lifts per-user LLM speed 42% on Trainium</h2>
-        <p>One user went from 14 to 19.9 tokens a second on a 1.1T-parameter model.</p>
-        <div class="links">
-          <a class="watch" href="https://www.youtube.com/shorts/-CBF-_wkb34" target="_blank" rel="noopener">Watch the short</a>
-          <a class="src" href="https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/" target="_blank" rel="noopener">david.alvarezrosa.com ↗</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="card">
-      <a class="thumb" href="https://www.youtube.com/shorts/-mSJMm0a4cA" target="_blank" rel="noopener" aria-label="Watch: LarpCity runs an Xbox Series game natively on Windows">
-        <img src="https://i.ytimg.com/vi/-mSJMm0a4cA/hqdefault.jpg" alt="" loading="lazy" width="480" height="360" />
-        <span class="play" aria-hidden="true"></span>
-      </a>
-      <div class="body">
-        <div class="meta"><time datetime="2026-12-13">Dec 13, 2026</time><span class="tag">Release</span></div>
-        <h2>LarpCity runs an Xbox Series game natively on Windows</h2>
-        <p>No console needed, and the stable build covers NVIDIA, AMD, Intel Arc and Linux.</p>
-        <div class="links">
-          <a class="watch" href="https://www.youtube.com/shorts/-mSJMm0a4cA" target="_blank" rel="noopener">Watch the short</a>
-          <a class="src" href="https://github.com/Covex-Code/covex-neuron" target="_blank" rel="noopener">Covex-Code/covex-neuron ↗</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="card">
-      <a class="thumb" href="https://www.youtube.com/shorts/FnNflyYJ130" target="_blank" rel="noopener" aria-label="Watch: iDroid 0.6 boots macOS and iPadOS on an Android phone">
-        <img src="https://i.ytimg.com/vi/FnNflyYJ130/hqdefault.jpg" alt="" loading="lazy" width="480" height="360" />
-        <span class="play" aria-hidden="true"></span>
-      </a>
-      <div class="body">
-        <div class="meta"><time datetime="2026-12-12">Dec 12, 2026</time><span class="tag">Release</span></div>
-        <h2>iDroid 0.6 boots macOS and iPadOS on an Android phone</h2>
-        <p>No CPU emulation: the phone's arm64 chip runs Apple's systems directly.</p>
-        <div class="links">
-          <a class="watch" href="https://www.youtube.com/shorts/FnNflyYJ130" target="_blank" rel="noopener">Watch the short</a>
-          <a class="src" href="https://github.com/tiann/iDroid" target="_blank" rel="noopener">tiann/iDroid ↗</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="card">
-      <a class="thumb" href="https://www.youtube.com/shorts/UayblTQLs34" target="_blank" rel="noopener" aria-label="Watch: Neovim 0.13 finally gets multicursor editing">
-        <img src="https://i.ytimg.com/vi/UayblTQLs34/hqdefault.jpg" alt="" loading="lazy" width="480" height="360" />
-        <span class="play" aria-hidden="true"></span>
-      </a>
-      <div class="body">
-        <div class="meta"><time datetime="2026-12-11">Dec 11, 2026</time><span class="tag">News</span></div>
-        <h2>Neovim 0.13 finally gets multicursor editing</h2>
-        <p>Press Q to drop cursors, and every edit repeats at each one.</p>
-        <div class="links">
-          <a class="watch" href="https://www.youtube.com/shorts/UayblTQLs34" target="_blank" rel="noopener">Watch the short</a>
-          <a class="src" href="https://neovim.io/news/release-0.13/" target="_blank" rel="noopener">neovim.io ↗</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="card">
-      <a class="thumb" href="https://www.youtube.com/shorts/AmiNqxkdUa0" target="_blank" rel="noopener" aria-label="Watch: Olo gives every coding agent its own Linux desktop">
-        <img src="https://i.ytimg.com/vi/AmiNqxkdUa0/hqdefault.jpg" alt="" loading="lazy" width="480" height="360" />
-        <span class="play" aria-hidden="true"></span>
-      </a>
-      <div class="body">
-        <div class="meta"><time datetime="2026-12-10">Dec 10, 2026</time><span class="tag">News</span></div>
-        <h2>Olo gives every coding agent its own Linux desktop</h2>
-        <p>What if Claude Code and Codex each had a screen of their own?</p>
-        <div class="links">
-          <a class="watch" href="https://www.youtube.com/shorts/AmiNqxkdUa0" target="_blank" rel="noopener">Watch the short</a>
-          <a class="src" href="https://olo-desktop.com/" target="_blank" rel="noopener">olo-desktop.com ↗</a>
-        </div>
-      </div>
-    </article></div>
-      </section>
-      <section>
-        <p class="section-label">Formats</p>
-        <div class="formats">
-          <div class="format"><h3>Repo of the day</h3><p>A new repo gaining stars fast: what it does, who it's for, how to install it.</p></div>
-          <div class="format"><h3>Release radar</h3><p>The changes that matter in a major release, taken from the release notes.</p></div>
-          <div class="format"><h3>Fastest risers</h3><p>Every Sunday, the week's top star growth as an animated chart.</p></div>
-          <div class="format"><h3>X vs Y</h3><p>Two tools in the same space, side by side: stars, downloads, license, size.</p></div>
-          <div class="format"><h3>Dev news</h3><p>The developer story everyone is discussing, and what it changes for you.</p></div>
-        </div>
-      </section>
-      <section>
-        <div class="facts">
-          <h2>Facts, not hype</h2>
-          <p>Every number in a video comes from the project's public page or API and is checked before publishing. If something is wrong, <a href="https://github.com/devradarproject/devradar/issues">open an issue</a>.</p>
-        </div>
-      </section>
-    </div>
+      <ul><li><a href="https://github.com/huggingface/transformers">huggingface/transformers</a><b>170,184 stars</b></li><li><a href="https://github.com/Bndrwe/bob">Bndrwe/bob</a><b>3,598 stars</b></li><li><a href="https://github.com/langchain-ai/langchain">langchain-ai/langchain</a><b>151,132 stars</b></li><li><a href="https://github.com/jonathanmuller/NoModem">jonathanmuller/NoModem</a><b>8,775 stars</b></li></ul>
+    </section>
   </main>
+<script>
+const q = document.querySelector("[type=search]"), rows = [...document.querySelectorAll(".tools li")];
+q?.addEventListener("input", () => {
+  const v = q.value.trim().toLowerCase();
+  let n = 0;
+  for (const r of rows) { r.hidden = !r.textContent.toLowerCase().includes(v); if (!r.hidden) n++; }
+  document.querySelector(".tools").hidden = !n;
+  document.querySelector(".none").hidden = !!n;
+});
+const copy = document.querySelector("[data-copy]");
+copy?.addEventListener("click", async () => {
+  await navigator.clipboard.writeText(copy.previousElementSibling.textContent);
+  copy.textContent = "Copied";
+  setTimeout(() => { copy.textContent = "Copy"; }, 1600);
+});
+</script>
   <footer>
     <div class="wrap">
       <span>© 2026 DevRadar</span>
-      <span><a href="./">Home</a> · <a href="privacy.html">Privacy policy</a> · <a href="https://www.youtube.com/@dailydevradar" target="_blank" rel="noopener">YouTube @dailydevradar</a> · <a href="https://github.com/devradarproject/devradar">GitHub</a></span>
+<span class="links"><a href="privacy.html">Privacy</a><a href="https://www.youtube.com/@dailydevradar">YouTube</a><a href="https://github.com/devradarproject/devradar">GitHub</a></span>
     </div>
   </footer>
 </body>
